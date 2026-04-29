@@ -38,17 +38,17 @@ Results are saved to a spreadsheet (`.csv` file) that you can open in Excel or G
 Type the command below, replacing the path with wherever you saved this folder:
 
 ```
-cd /path/to/classify_long
+cd /path/to/classify_long-main
 ```
 
 **Example on macOS/Linux:**
 ```
-cd ~/Documents/classify_long
+cd ~/Documents/classify_long-main
 ```
 
 **Example on Windows:**
 ```
-cd C:\Users\YourName\Documents\classify_long
+cd C:\Users\YourName\Documents\classify_long-main
 ```
 
 ---
